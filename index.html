@@ -900,7 +900,7 @@
                 <div id="music-status" class="music-status" data-i18n="music_fallback">
                     الوضع الافتراضي: لحن بيانو هادئ (Web Audio) — يمكنك رفع ملف «A Thousand Years» لتشغيله مباشرة.
                 </div>
-                <audio id="tribute-audio" preload="metadata" loop></audio>
+                <audio id="tribute-audio" src="song.mp3" preload="metadata" loop></audio>
             </section>
 
             <!-- Tree Stage -->
@@ -1483,7 +1483,7 @@
             const trackArtistInput = document.getElementById("track-artist-input");
             const musicStatus = document.getElementById("music-status");
 
-            let hasCustomSource = false;
+            let hasCustomSource = true;
             let isMusicPlaying = false;
             let pianoTimer = null;
             let pianoStep = 0;
